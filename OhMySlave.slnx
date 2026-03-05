@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src\OhMySlave.Core\OhMySlave.Core.csproj" />
+  <Project Path="src\OhMySlave.Db\OhMySlave.Db.csproj" />
+  <Project Path="src\OhMySlave.Api\OhMySlave.Api.csproj" />
+  <Project Path="src\OhMySlave.ServiceDefaults\OhMySlave.ServiceDefaults.csproj" />
+  <Project Path="src\OhMySlave.AppHost\OhMySlave.AppHost.csproj" />
+  <Project Path="tests\OhMySlave.Api.Tests\OhMySlave.Api.Tests.csproj" />
+</Solution>

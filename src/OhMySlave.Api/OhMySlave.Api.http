@@ -1,0 +1,6 @@
+@OhMySlave.Api_HostAddress = http://localhost:5257
+
+GET {{OhMySlave.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
